@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ashrafi.am | مريم أشرفي</title>
+<meta name="claude:search" content="صفحة عربية لمعرض لوحات الرسامة مريم أشرفي بلون أخضر الغار الداكن. تعرض اللوحات بمقاساتها وأسعارها وحالتها وتتيح تجهيز رسالة حجز عبر انستغرام.">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1d2820;--panel:#26332a;--laurel:#a9ba9d;--gold:#cf6f50;--cream:#f1ede3;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:Tajawal,sans-serif;line-height:1.8}
+h1,h2,h3{font-family:'El Messiri',serif;line-height:1.4}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header.wrap{text-align:center;padding:48px 20px 56px;background:radial-gradient(ellipse at top,#34452f,transparent 70%)}
+header img{width:min(440px,90%);height:auto}
+h1{font-size:1.25rem;font-weight:500;color:var(--laurel);margin:14px 0 24px}
+#lang{width:auto;display:block;margin:0 auto 24px;padding:2px 18px;background:transparent;border:1px solid var(--laurel);color:var(--laurel);border-radius:20px;font-weight:400}
+h3[data-en]:lang(en)+.en{display:none}
+.cta{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:8px 30px;border-radius:40px;text-decoration:none}
+</style>
+<header class="wrap">
+<button id="lang" type="button">English</button>
+<img src="logo.png" alt="ashrafi.am — Mariam Ashrafi">
+<h1 data-en="Paintings made with passion">لوحات مرسومة بشغف</h1>
+<a class="cta" href="#gallery" data-en="Browse the paintings">تصفّح اللوحات</a>
+</header>
+<style>
+h2{text-align:center;color:var(--gold);font-size:1.9rem;margin-bottom:6px}
+.note{text-align:center;color:var(--laurel);font-size:.9rem;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:var(--panel);border-radius:14px;overflow:hidden;border:1px solid #3a4a3c;display:flex;flex-direction:column}
+.frame{position:relative;padding:18px 12px;min-height:330px;display:flex;align-items:center;justify-content:center}
+.frame a{display:block;line-height:0}
+.frame img{display:block;max-width:100%;height:auto;border:5px solid #efe9dc;box-shadow:0 10px 24px #0007;cursor:zoom-in}
+.badge{position:absolute;top:28px;right:28px;padding:0 14px;border-radius:20px;font-size:.85rem;font-weight:700;background:var(--laurel);color:#17201a}
+.badge.res{background:var(--cream)}.badge.sold{background:#c0392b;color:#fff}
+.info{padding:14px 18px 20px;text-align:center;margin-top:auto}
+.info h3{font-size:1.3rem}
+.en{font-style:italic;color:var(--cream);opacity:.75;font-size:.95rem}
+.meta{color:var(--laurel);font-size:.9rem}
+.price{font-size:1.5rem;color:var(--gold);font-weight:700;margin:4px 0 10px}
+button,.btn{font:inherit;font-weight:700;width:100%;padding:9px;border-radius:8px;border:0;background:var(--laurel);color:#17201a;cursor:pointer;text-align:center;text-decoration:none;display:block}
+.hint{font-size:.8rem;color:var(--laurel);margin-top:6px}
+button:disabled{background:transparent;border:1px solid #4a5a4c;color:#8a9886;cursor:default}
+button.sold:disabled{background:#c0392b;border-color:#e0574a;color:#fff;box-shadow:0 0 16px #e0483acc}
+</style>
+<main class="wrap" id="gallery">
+<h2 data-en="Gallery">المعرض</h2>
+<p class="note" data-en="Original works with their listed sizes">أعمال أصلية بمقاساتها المعتمدة</p>
+<div class="grid">
+<article class="card">
+<div class="frame"><a href="paintings/Foggy%20Forest.jpg" target="_blank" rel="noopener" title="Foggy Forest — 50 × 70 cm"><img src="paintings/Foggy%20Forest.jpg" alt="غابةٌ في الضباب — Foggy Forest" loading="lazy"></a><span class="badge sold" data-en="Sold">مباعة</span></div>
+<div class="info"><h3 data-en="Foggy Forest">غابةٌ في الضباب</h3><p class="en" lang="en" dir="ltr">Foggy Forest</p><p class="meta" data-en="50 × 70 cm · 2025">50 × 70 سم · 2025</p><p class="price"><bdi dir="ltr">$50</bdi></p><button class="book sold" disabled data-en="Sold out">تم بيعها</button></div></article>
+<article class="card">
+<div class="frame"><a href="paintings/Autumn%20Haven.jpg" target="_blank" rel="noopener" title="Autumn Haven — 50 × 40 cm"><img src="paintings/Autumn%20Haven.jpg" alt="ملاذ الخريف — Autumn Haven" loading="lazy"></a><span class="badge sold" data-en="Sold">مباعة</span></div>
+<div class="info"><h3 data-en="Autumn Haven">ملاذ الخريف</h3><p class="en" lang="en" dir="ltr">Autumn Haven</p><p class="meta" data-en="50 × 40 cm · 2026">50 × 40 سم · 2026</p><p class="price"><bdi dir="ltr">$15</bdi></p><button class="book sold" disabled data-en="Sold out">تم بيعها</button></div></article>
+<article class="card">
+<div class="frame"><a href="paintings/Stillness%20in%20Bloom.jpg" target="_blank" rel="noopener" title="Stillness in Bloom — A3"><img src="paintings/Stillness%20in%20Bloom.jpg" alt="سكونٌ يتفتّح — Stillness in Bloom" loading="lazy"></a></div>
+<div class="info"><h3 data-en="Stillness in Bloom">سكونٌ يتفتّح</h3><p class="en" lang="en" dir="ltr">Stillness in Bloom</p><p class="meta" data-en="A3 · 29.7 × 42 cm">A3 · 29.7 × 42 سم</p><p class="price"><bdi dir="ltr">$15</bdi></p><a class="btn book" data-name="سكونٌ يتفتّح" data-name-en="Stillness in Bloom" data-price="15" data-en="Reserve" href="https://ig.me/m/ashrafi.am" target="_blank" rel="noopener">احجز</a><p class="hint" aria-live="polite"></p></div></article>
+<article class="card">
+<div class="frame"><a href="paintings/Dusk%20Walk.jpg" target="_blank" rel="noopener" title="Dusk Walk — 14 × 25 cm"><img src="paintings/Dusk%20Walk.jpg" alt="تمشّي عند الغروب — Dusk Walk" loading="lazy"></a></div>
+<div class="info"><h3 data-en="Dusk Walk">تمشّي عند الغروب</h3><p class="en" lang="en" dir="ltr">Dusk Walk</p><p class="meta" data-en="14 × 25 cm">14 × 25 سم</p><p class="price"><bdi dir="ltr">$10</bdi></p><a class="btn book" data-name="تمشّي عند الغروب" data-name-en="Dusk Walk" data-price="10" data-en="Reserve" href="https://ig.me/m/ashrafi.am" target="_blank" rel="noopener">احجز</a><p class="hint" aria-live="polite"></p></div></article>
+</div>
+</main>
+<style>
+section.wrap{margin-top:80px;text-align:center}
+section p{max-width:560px;margin:auto}
+footer{margin-top:70px;padding:30px 20px;text-align:center;border-top:1px solid #3a4a3c;color:var(--laurel)}
+</style>
+<section class="wrap"><h2 data-en="About Mariam">عن مريم</h2><p data-en="Lebanese painter and translator">رسامة ومترجمة لبنانية</p></section>
+<footer><a href="https://www.instagram.com/ashrafi.am" target="_blank" rel="noopener"><span data-en="Instagram">انستغرام</span>: <bdi>@ashrafi.am</bdi></a></footer>
+<script>
+document.querySelectorAll('a.book').forEach(a=>a.addEventListener('click',()=>{
+ const en=document.documentElement.lang==='en';
+ const price=a.dataset.price;
+ const msg=en?'Hello, I would like to reserve the painting "'+a.dataset.nameEn+'"'+(price?' ($'+price+')':'')+'. Is it still available?':'مرحباً، أرغب بحجز لوحة «'+a.dataset.name+'»'+(price?' بسعر '+price+'$':'')+'. هل ما زالت متوفرة؟';
+ const hint=a.nextElementSibling;
+ const fail=()=>hint.textContent=(en?'Copy failed, please send her: ':'تعذّر النسخ، أرسل لها: ')+msg;
+ try{navigator.clipboard.writeText(msg).then(()=>hint.textContent=(en?'Copied ✓':'تم النسخ ✓'),fail)}catch(e){fail()}
+}));
+const setLang=en=>{
+ const d=document.documentElement;d.lang=en?'en':'ar';d.dir=en?'ltr':'rtl';
+ document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.ar??=e.textContent;e.textContent=en?e.dataset.en:e.dataset.ar});
+ document.querySelectorAll('.hint').forEach(e=>e.textContent='');
+ document.getElementById('lang').textContent=en?'العربية':'English';
+};
+document.getElementById('lang').onclick=()=>{const en=document.documentElement.lang!=='en';setLang(en);try{history.replaceState(null,'',en?'#en':'#ar')}catch(e){}};
+if(location.hash==='#en')setLang(true);
+</script>
+</body>
+</html>
